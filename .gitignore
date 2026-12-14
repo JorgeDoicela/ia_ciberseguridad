@@ -1,0 +1,46 @@
+# Secretos, claves y configuracion local
+.env
+.env.*
+*.token
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+*.ppk
+id_rsa
+id_rsa.pub
+id_dsa
+id_dsa.pub
+id_ecdsa
+id_ecdsa.pub
+id_ed25519
+id_ed25519.pub
+credentials.json
+credentials.yaml
+credentials.yml
+credentials.ini
+credentials.txt
+secrets.json
+secrets.yaml
+secrets.yml
+secrets.ini
+secrets.txt
+
+# Logs, telemetria, capturas y muestras de laboratorio local
+*.log
+*.evtx
+*.pcap
+*.pcapng
+*.eml
+
+# Pesos de modelos y caches locales
+*.gguf
+*.safetensors
+*.bin
+
+# Notebooks y Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
