@@ -108,7 +108,7 @@ ia_ciberseguridad/
 Consulta el catálogo maestro en **[Documentación Técnica Completa](docs/00-indice-general.md)**:
 
 - **Arquitectura y Red:** [Visión General](docs/01-arquitectura/01-vision-general-y-fronteras.md) y [Modos de Ejecución y Seguridad de Red](docs/01-arquitectura/02-modos-de-ejecucion-y-seguridad-de-red.md).
-- **Hardware y Cumplimiento Colab:** [Matriz de GPUs, VRAM y Disco](docs/02-entorno-colab-y-hardware/01-matriz-gpus-vram-disco-y-unidades.md) y [Cumplimiento de ToS de Colab y Sesiones](docs/02-entorno-colab-y-hardware/02-cumplimiento-tos-colab-y-sesiones.md).
+- **Hardware y Cumplimiento Colab:** [Matriz de GPUs, VRAM y Disco](docs/02-entorno-colab-y-hardware/01-matriz-gpus-vram-disco-y-unidades.md), [Cumplimiento de ToS de Colab y Sesiones](docs/02-entorno-colab-y-hardware/02-cumplimiento-tos-colab-y-sesiones.md) y [Servidor GPU Dedicado y Hardening](docs/02-entorno-colab-y-hardware/03-servidor-gpu-dedicado-y-hardening.md).
 - **Notebooks:** [Asistente Defensivo en Colab](docs/03-notebooks-y-laboratorios/01-asistente-defensivo-colab.md).
 - **Clientes e Integraciones:** [Referencia Scripts PowerShell](docs/04-clientes-locales-e-integraciones/01-referencia-scripts-powershell.md) e [Integración OpenAI / Editores](docs/04-clientes-locales-e-integraciones/02-integracion-clientes-openai.md).
 - **Bitácora y Plan de Estudio:** [Estado Actual](docs/05-bitacora-y-continuacion/01-estado-actual-y-hallazgos-validados.md), [Guía de Continuación](docs/05-bitacora-y-continuacion/02-guia-de-continuacion-paso-a-paso.md) y [Plan de Laboratorios Defensivos con IA](docs/05-bitacora-y-continuacion/03-plan-laboratorios-defensa-con-ia.md).

@@ -51,3 +51,4 @@ Si deseas conectar `scripts/chat_defensivo.ps1`, extensiones de editor (Cline, C
 2. **Proveedores GPU Dedicados para APIs (pago por uso explícito):**
    - Plataformas como **RunPod**, **Modal**, **Vast.ai** o máquinas virtuales GPU propias (por ejemplo **Google Cloud Compute Engine / Vertex AI**) permiten contractualmente exponer endpoints HTTPS autenticados con `Bearer Token` sin infringir términos de servicio.
    - En ese escenario, utiliza `scripts/chat_defensivo.ps1 -BaseUrl 'https://<tu-endpoint>'` definiendo `$env:LLM_API_TOKEN`.
+   - Consulta la guía detallada de arquitectura segura, hardening y control de costos en [03 — Servidor GPU Dedicado y Hardening](03-servidor-gpu-dedicado-y-hardening.md).

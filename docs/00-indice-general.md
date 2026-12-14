@@ -22,6 +22,7 @@ Catálogo maestro de la documentación técnica del proyecto **Laboratorio de Mo
 | --- | --- |
 | [01-matriz-gpus-vram-disco-y-unidades.md](02-entorno-colab-y-hardware/01-matriz-gpus-vram-disco-y-unidades.md) | Matriz de capacidades por GPU (T4, L4, A100 40/80 GB) para inferencia defensiva, reglas de VRAM, disco efímero y optimización de unidades. |
 | [02-cumplimiento-tos-colab-y-sesiones.md](02-entorno-colab-y-hardware/02-cumplimiento-tos-colab-y-sesiones.md) | Política oficial de sesiones de Google Colab, prohibición de túneles/proxies remotos (`cloudflared`, `ngrok`) y alternativas seguras para APIs. |
+| [03-servidor-gpu-dedicado-y-hardening.md](02-entorno-colab-y-hardware/03-servidor-gpu-dedicado-y-hardening.md) | Guía opcional de escalado a servidores GPU dedicados bajo demanda (RunPod, Modal, Vast.ai, VM cloud), arquitectura segura, checklist de hardening y control de costos. |
 
 ### 03 — Notebooks y Laboratorios en Colab
 | Documento | Contenido |
