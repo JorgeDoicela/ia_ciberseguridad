@@ -55,7 +55,7 @@ Toda contribución debe alinearse con el enfoque ético, defensivo y conforme a 
 
 Ante cualquier tarea dentro de este repositorio que involucre scripts de seguridad, notebooks de Colab, prompts de ciberseguridad, auditoría de archivos o documentación de laboratorios, el agente está **obligado** a consultar y aplicar la skill local:
 
-- [.agents/skills/ciberseguridad-etica/SKILL.md](../skills/ciberseguridad-etica/SKILL.md)
+- [.agents/skills/ciberseguridad-etica/SKILL.md](skills/ciberseguridad-etica/SKILL.md)
 
 ---
 
@@ -64,7 +64,7 @@ Ante cualquier tarea dentro de este repositorio que involucre scripts de segurid
 - **Aislamiento de red en Colab:** Ollama dentro de Colab escucha únicamente en `127.0.0.1:11434`, sin exponer puertos ni abrir túneles externos.
 - **Seguridad en clientes PowerShell:** Exigir `https://` y autenticación Bearer (`$env:LLM_API_TOKEN` o `-AsSecureString`) para cualquier host remoto, manteniendo `http://` únicamente para `localhost`/`127.0.0.1`/`::1`, y rechazar activamente dominios de túneles efímeros (`trycloudflare.com`, `ngrok.io`, `ngrok-free.app`, `ngrok-free.dev`, `loca.lt`).
 - **Protección de credenciales y datos (OWASP LLM06):** Mantener el bloqueo de archivos sensibles (`.env`, `.pem`, `.key`, `.pfx`, `.p12`, `.token`, `.kdbx`, `id_rsa*`, `credentials.*`, `secrets.*`), el límite de tamaño de `512 KB` al adjuntar archivos y la paridad con `.gitignore`; verificar siempre `outputs: []` y `execution_count: null` en todos los `.ipynb` antes de finalizar cambios.
-- **Tono sobrio y verificable:** Redacción técnica fáctica, en español profesional, sin emojis ni lenguaje promocional, sin rutas absolutas locales (`C:\Users\`, `/home/`, `file:///`) y manteniendo sincronizados `SECURITY.md`, `README.md`, `.agents/rules/AGENTS.md` y `docs/`.
+- **Tono sobrio y verificable:** Redacción técnica fáctica, en español profesional, sin emojis ni lenguaje promocional, sin rutas absolutas locales (`C:\Users\`, `/home/`, `file:///`) y manteniendo sincronizados `SECURITY.md`, `README.md`, `.agents/AGENTS.md` y `docs/`.
 
 ---
 
@@ -76,7 +76,7 @@ Todo agente debe respetar la estructura modular y las reglas de modificación de
 | --- | --- | --- |
 | `colab/` | Notebooks interactivos de Google Colab (sin túneles externos). | Deben ser JSON válidos (`nbformat 4.5`), con `outputs: []` y `execution_count: null`, aviso ético en la primera celda y `SYSTEM_PROMPT` defensivo. |
 | `scripts/` | Clientes locales en PowerShell (`.ps1`) sin dependencias externas. | Deben pasar el parser de PowerShell con `0` errores, mantener default `http://127.0.0.1:11434`, exigir `https://` + token en remotos, rechazar túneles efímeros y llevar aviso ético en `.DESCRIPTION`. |
-| `docs/` | Documentación técnica Docs-as-Code con taxonomía numérica (`00-` a `06-`). | Usar enlaces relativos portables, tono técnico sobrio, cero emojis y sincronizar [docs/00-indice-general.md](../../docs/00-indice-general.md) ante cualquier archivo nuevo o renombrado. |
+| `docs/` | Documentación técnica Docs-as-Code con taxonomía numérica (`00-` a `06-`). | Usar enlaces relativos portables, tono técnico sobrio, cero emojis y sincronizar [docs/00-indice-general.md](../docs/00-indice-general.md) ante cualquier archivo nuevo o renombrado. |
 | `README.md` y `SECURITY.md` | Punto de entrada del proyecto y política de seguridad/uso ético. | Mantener siempre visible el aviso de uso exclusivamente ético, educativo, defensivo y conforme a ToS, así como la referencia a `LICENSE`. |
 | `.gitignore` | Higiene de control de versiones contra fugas de secretos y muestras. | Excluir siempre `.env*`, claves privadas, bases de contraseñas, logs, capturas `.pcap`/`.evtx`, muestras `.eml` y pesos de modelos. |
 | `LICENSE` | Licencia oficial `GNU AGPLv3`. | **Solo lectura:** no modificar el texto oficial de la licencia salvo instrucción explícita del titular del repositorio. |
@@ -102,7 +102,7 @@ Antes de dar por finalizada cualquier modificación o preparar un `git commit`, 
 2. **Scripts sin errores de sintaxis:** Todos los `scripts/*.ps1` reportan `0` errores en `[System.Management.Automation.Language.Parser]::ParseFile(...)`.
 3. **Cero secretos, rutas locales ni patrones prohibidos:** Escaneo sobre todos los archivos del árbol de trabajo (con `git grep` si existe `.git`, o `Select-String` en PowerShell si aún no se inicializa Git) confirmando `0` tokens reales, `0` claves privadas, `0` rutas absolutas locales y `0` payloads maliciosos.
 4. **Integridad documental:** `0` enlaces Markdown relativos rotos y `0` emojis en código o documentación.
-5. **Sincronización integral:** Todo cambio de arquitectura, seguridad o scripts queda reflejado en `README.md`, `SECURITY.md`, `.agents/rules/AGENTS.md` y el módulo correspondiente de `docs/`.
+5. **Sincronización integral:** Todo cambio de arquitectura, seguridad o scripts queda reflejado en `README.md`, `SECURITY.md`, `.agents/AGENTS.md` y el módulo correspondiente de `docs/`.
 
 ---
 

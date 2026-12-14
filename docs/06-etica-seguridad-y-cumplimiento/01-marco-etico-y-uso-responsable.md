@@ -51,7 +51,7 @@ Este repositorio ha sido creado con un propósito **exclusivamente educativo, ac
 
 Para garantizar que cualquier agente de IA que colabore en este proyecto mantenga de forma permanente el enfoque ético y rechace cualquier contenido malicioso o contrario a los ToS de Google Colab, el repositorio incorpora dos mecanismos nativos versionados:
 
-1. **Regla permanente del repositorio:** [.agents/rules/AGENTS.md](../../.agents/rules/AGENTS.md) — directriz obligatoria siempre activa que prohíbe contenido malicioso, túneles en Colab y eliminación de salvaguardas.
+1. **Regla permanente del repositorio:** [.agents/AGENTS.md](../../.agents/AGENTS.md) — directriz obligatoria siempre activa que prohíbe contenido malicioso, túneles en Colab y eliminación de salvaguardas.
 2. **Skill especializada de ciberseguridad ética:** [.agents/skills/ciberseguridad-etica/SKILL.md](../../.agents/skills/ciberseguridad-etica/SKILL.md) — protocolo operativo paso a paso para clasificar solicitudes, redirigir hacia defensa y auditar el repositorio antes de cada commit.
 
 ---
@@ -63,7 +63,7 @@ El proyecto adopta la licencia **[GNU Affero General Public License v3.0 (AGPL-3
 1. **Transparencia obligatoria (Copyleft fuerte con cláusula de red):** Quien redistribuya versiones modificadas o ejecute una versión modificada como servicio en red está obligado a poner a disposición el código fuente completo bajo la misma licencia `AGPL-3.0`.
 2. **Protección legal del autor:** Incorpora de forma formal la exención de garantías y limitación de responsabilidad (Secciones 15 y 16).
 
-De conformidad con la Sección 7 de `AGPL-3.0`, las directrices éticas y de ciberseguridad defensiva de este documento, [SECURITY.md](../../SECURITY.md) y [.agents/rules/AGENTS.md](../../.agents/rules/AGENTS.md) rigen la gobernanza y contribuciones del proyecto sin alterar ni contradecir el texto legal oficial de la licencia.
+De conformidad con la Sección 7 de `AGPL-3.0`, las directrices éticas y de ciberseguridad defensiva de este documento, [SECURITY.md](../../SECURITY.md) y [.agents/AGENTS.md](../../.agents/AGENTS.md) rigen la gobernanza y contribuciones del proyecto sin alterar ni contradecir el texto legal oficial de la licencia.
 
 ---
 

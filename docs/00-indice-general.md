@@ -2,7 +2,7 @@
 
 Catálogo maestro de la documentación técnica del proyecto **Laboratorio de Modelos LLM para Ciberseguridad Defensiva**. Todos los documentos siguen la convención Docs-as-Code con taxonomía jerárquica numérica y enlaces relativos portables.
 
-[Volver al README principal](../README.md) | [Política de Seguridad](../SECURITY.md) | [Reglas Éticas del Repositorio](../.agents/rules/AGENTS.md)
+[Volver al README principal](../README.md) | [Política de Seguridad](../SECURITY.md) | [Reglas Éticas del Repositorio](../.agents/AGENTS.md)
 
 > [!IMPORTANT]
 > Toda la documentación, código y laboratorios de este repositorio tienen fines estrictamente educativos, defensivos y conformes a los Términos de Servicio de Google Colab y demás plataformas. Consulta el [Marco Ético y Uso Responsable](06-etica-seguridad-y-cumplimiento/01-marco-etico-y-uso-responsable.md) antes de ejecutar cualquier ejercicio.

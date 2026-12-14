@@ -18,7 +18,7 @@ Entorno reproducible de estudio y análisis defensivo con modelos de lenguaje *o
   2. **Cero datos confidenciales en la nube o en Git:** No subas a Colab ni al repositorio logs reales de trabajo, datos personales (PII), contraseñas ni claves privadas; usa siempre muestras de laboratorio o texto estrictamente anonimizado.
   3. **Higiene en Colab:** Borra siempre las salidas (`Editar > Borrar todas las salidas`) antes de guardar o subir un notebook y desconecta el entorno de ejecución al terminar.
 - **Cumplimiento estricto con Google Colab:** Este repositorio **prohíbe explícitamente** abrir túneles externos (`cloudflared`, `ngrok`, `localtunnel`), levantar proxies remotos, usar scripts *keep-alive* o ejecutar escáneres de red dentro de Google Colab, protegiendo tu cuenta frente a restricciones de los Términos de Servicio.
-- **Políticas completas:** Consulta [SECURITY.md](SECURITY.md), el [Marco Ético y Uso Responsable](docs/06-etica-seguridad-y-cumplimiento/01-marco-etico-y-uso-responsable.md), las reglas permanentes del repositorio en [.agents/rules/AGENTS.md](.agents/rules/AGENTS.md) y la skill local [.agents/skills/ciberseguridad-etica/SKILL.md](.agents/skills/ciberseguridad-etica/SKILL.md).
+- **Políticas completas:** Consulta [SECURITY.md](SECURITY.md), el [Marco Ético y Uso Responsable](docs/06-etica-seguridad-y-cumplimiento/01-marco-etico-y-uso-responsable.md), las reglas permanentes del repositorio en [.agents/AGENTS.md](.agents/AGENTS.md) y la skill local [.agents/skills/ciberseguridad-etica/SKILL.md](.agents/skills/ciberseguridad-etica/SKILL.md).
 
 ---
 
@@ -82,8 +82,7 @@ ia_ciberseguridad/
 ├── SECURITY.md                                    # Política de seguridad, uso permitido y reporte responsable
 ├── .gitignore                                     # Exclusión de secretos, claves, logs, capturas y pesos
 ├── .agents/                                       # Personalizaciones versionadas para agentes de IA
-│   ├── rules/
-│   │   └── AGENTS.md                              # Regla permanente de ciberseguridad ética para agentes de IA
+│   ├── AGENTS.md                                  # Regla permanente de ciberseguridad ética para agentes de IA
 │   └── skills/
 │       └── ciberseguridad-etica/
 │           └── SKILL.md                           # Skill operativa de ciberseguridad ética y auditoría
@@ -122,4 +121,4 @@ Consulta el catálogo maestro en **[Documentación Técnica Completa](docs/00-in
 - Nunca almacenes tokens (`LLM_API_TOKEN`), claves privadas ni archivos `.env` en código o archivos versionados; utilízalos únicamente mediante variables de sesión temporales (`$env:LLM_API_TOKEN`) o gestores de secretos.
 - Borra siempre todas las salidas de los notebooks (`Editar > Borrar todas las salidas`) antes de guardar o hacer commit en Git.
 - **Licencia ([GNU AGPLv3](LICENSE)):** Este proyecto se distribuye bajo la **GNU Affero General Public License v3.0**. Cualquier persona u organización que modifique y redistribuya este software —o que lo modifique y lo ejecute como servicio accesible a través de una red— está obligada a publicar el código fuente completo de sus modificaciones bajo la misma licencia `AGPL-3.0`, conservando los avisos de autoría y descargo de garantías (*AS IS*, sin responsabilidad para el autor).
-- **Política ética del proyecto:** Este repositorio existe exclusivamente para fines educativos y de ciberseguridad defensiva; revisa [SECURITY.md](SECURITY.md) y [.agents/rules/AGENTS.md](.agents/rules/AGENTS.md).
+- **Política ética del proyecto:** Este repositorio existe exclusivamente para fines educativos y de ciberseguridad defensiva; revisa [SECURITY.md](SECURITY.md) y [.agents/AGENTS.md](.agents/AGENTS.md).
