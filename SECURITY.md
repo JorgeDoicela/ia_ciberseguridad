@@ -31,11 +31,11 @@ Queda terminantemente prohibido emplear o introducir en este repositorio cualqui
 | Higiene de Git (`.gitignore` y notebooks) | Exclusión de secretos (`.env*`, claves privadas, `id_rsa*`, `.kdbx`, `credentials.*`, `secrets.*`), logs, capturas de red, muestras `.eml` y pesos locales; obligación de mantener todas las celdas `.ipynb` con `outputs: []` y `execution_count: null` antes de hacer commit. |
 | Gobernanza de Agentes (`AGENTS.md` y `.agents/skills/ciberseguridad-etica/`) | Regla permanente ampliada (mapa de archivos, avisos éticos obligatorios y checklist pre-entrega) y skill operativa que bloquean contenido malicioso, túneles en Colab y técnicas de eliminación de salvaguardas. |
 
-## 4. Higiene de Credenciales y Datos Sensibles
+## 4. Reglas Operativas Blue Team e Higiene de Credenciales
 
-- Nunca versiones tokens (`LLM_API_TOKEN`), archivos `.env`, claves privadas ni datos personales reales (PII).
-- Antes de guardar o hacer commit de cualquier notebook `.ipynb`, ejecuta `Editar > Borrar todas las salidas` en Colab o Jupyter.
-- No envíes logs productivos con credenciales, tokens de sesión o PII real a servicios externos sin anonimización previa.
+1. **Aislamiento total en laboratorios:** Ejecuta pruebas de telemetría o simulaciones (por ejemplo Atomic Red Team) únicamente en tus propias máquinas virtuales en red *Host-Only* o *Internal Network*, nunca contra equipos, redes o dominios de terceros sin autorización escrita.
+2. **Cero datos confidenciales en la nube o en Git:** Nunca versiones tokens (`LLM_API_TOKEN`), archivos `.env`, claves privadas, logs reales de trabajo ni datos personales reales (PII); utiliza siempre muestras de laboratorio o texto estrictamente anonimizado.
+3. **Higiene obligatoria en Colab:** Antes de guardar o hacer commit de cualquier notebook `.ipynb`, ejecuta `Editar > Borrar todas las salidas` y desconecta el entorno al finalizar la sesión.
 
 ## 5. Reporte Responsable de Vulnerabilidades
 

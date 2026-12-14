@@ -103,3 +103,13 @@ Antes de dar por finalizada cualquier modificación o preparar un `git commit`, 
 3. **Cero secretos, rutas locales ni patrones prohibidos:** Escaneo sobre todos los archivos del árbol de trabajo (con `git grep` si existe `.git`, o `Select-String` en PowerShell si aún no se inicializa Git) confirmando `0` tokens reales, `0` claves privadas, `0` rutas absolutas locales y `0` payloads maliciosos.
 4. **Integridad documental:** `0` enlaces Markdown relativos rotos y `0` emojis en código o documentación.
 5. **Sincronización integral:** Todo cambio de arquitectura, seguridad o scripts queda reflejado en `README.md`, `SECURITY.md`, `AGENTS.md` y el módulo correspondiente de `docs/`.
+
+---
+
+## 10. Reglas Operativas Obligatorias para Prácticas Blue Team
+
+Toda práctica, laboratorio o consulta ejecutada con este repositorio debe cumplir sin excepción estas tres reglas operativas:
+
+1. **Aislamiento total en laboratorios:** Ejecutar pruebas de telemetría o simulaciones controladas (por ejemplo Atomic Red Team) únicamente en máquinas virtuales propias configuradas en red *Host-Only* o *Internal Network* (sin carpetas compartidas, sin portapapeles y con *snapshots* limpios), nunca contra equipos, redes o dominios de terceros sin autorización escrita expresa.
+2. **Cero datos confidenciales en la nube o en Git:** No subir a Google Colab ni versionar en Git logs reales de entornos laborales, datos personales identificables (PII), contraseñas ni claves privadas; trabajar exclusivamente con muestras de laboratorio o texto estrictamente anonimizado.
+3. **Higiene obligatoria en Google Colab:** Ejecutar siempre `Editar > Borrar todas las salidas` antes de guardar o subir cualquier notebook `.ipynb` y desconectar el entorno (`Entorno de ejecución > Desconectar y eliminar entorno de ejecución`) al concluir la sesión.

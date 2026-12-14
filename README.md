@@ -13,7 +13,10 @@ Entorno reproducible de estudio y análisis defensivo con modelos de lenguaje *o
 > **Propósito estrictamente ético y defensivo:** Todos los notebooks, scripts, configuraciones y documentos de este repositorio tienen fines **exclusivamente educativos, académicos y de ciberseguridad defensiva** (análisis estático de código, revisión de logs, reglas Sigma/YARA, mapeo defensivo MITRE ATT&CK y remediación OWASP).
 
 - **Prohibición de uso malicioso:** Queda terminantemente prohibido emplear este proyecto para accesos no autorizados, explotación de sistemas de terceros, creación o distribución de malware, campañas de phishing, ataques DoS/DDoS o eliminación de salvaguardas de modelos de IA.
-- **Autorización y aislamiento:** Toda práctica activa de laboratorio debe ejecutarse únicamente en máquinas virtuales propias y aisladas (*Host-Only* / *Internal Network*) o sobre entornos con autorización escrita expresa.
+- **Reglas operativas obligatorias para prácticas Blue Team:**
+  1. **Aislamiento total en laboratorios:** Ejecuta pruebas de telemetría o simulaciones controladas únicamente en máquinas virtuales propias en red *Host-Only* o *Internal Network* (con *snapshots* limpios), nunca contra equipos, redes o dominios de terceros sin autorización escrita.
+  2. **Cero datos confidenciales en la nube o en Git:** No subas a Colab ni al repositorio logs reales de trabajo, datos personales (PII), contraseñas ni claves privadas; usa siempre muestras de laboratorio o texto estrictamente anonimizado.
+  3. **Higiene en Colab:** Borra siempre las salidas (`Editar > Borrar todas las salidas`) antes de guardar o subir un notebook y desconecta el entorno de ejecución al terminar.
 - **Cumplimiento estricto con Google Colab:** Este repositorio **prohíbe explícitamente** abrir túneles externos (`cloudflared`, `ngrok`, `localtunnel`), levantar proxies remotos, usar scripts *keep-alive* o ejecutar escáneres de red dentro de Google Colab, protegiendo tu cuenta frente a restricciones de los Términos de Servicio.
 - **Políticas completas:** Consulta [SECURITY.md](SECURITY.md), el [Marco Ético y Uso Responsable](docs/06-etica-seguridad-y-cumplimiento/01-marco-etico-y-uso-responsable.md), las reglas permanentes del repositorio en [AGENTS.md](AGENTS.md) y la skill local [.agents/skills/ciberseguridad-etica/SKILL.md](.agents/skills/ciberseguridad-etica/SKILL.md).
 

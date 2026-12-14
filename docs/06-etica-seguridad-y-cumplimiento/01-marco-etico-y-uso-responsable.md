@@ -25,10 +25,13 @@ Este repositorio ha sido creado con un propósito **exclusivamente educativo, ac
 
 ---
 
-## 3. Higiene de Secretos y Protección de Datos Sensibles (OWASP LLM06)
+## 3. Reglas Operativas Blue Team e Higiene de Datos (OWASP LLM06)
 
-- **Cero secretos en Git:** Nunca se versionan tokens (`LLM_API_TOKEN`), archivos `.env`, claves privadas (`.pem`, `.key`, `.pfx`), capturas de tráfico ni salidas de notebooks.
-- **Limpieza obligatoria de notebooks:** Antes de guardar o subir un archivo `.ipynb`, ejecutar siempre `Editar > Borrar todas las salidas`.
+1. **Aislamiento total en laboratorios:** Toda prueba de telemetría o simulación controlada debe ejecutarse exclusivamente en máquinas virtuales propias en red *Host-Only* o *Internal Network* (sin carpetas compartidas ni portapapeles y con *snapshots* limpios), nunca contra equipos, redes o dominios de terceros sin autorización escrita.
+2. **Cero datos confidenciales en la nube o en Git:** Nunca versiones tokens (`LLM_API_TOKEN`), archivos `.env`, claves privadas (`.pem`, `.key`, `.pfx`), capturas de tráfico, logs reales de trabajo ni datos personales (PII). Trabaja siempre con muestras de laboratorio o texto estrictamente anonimizado.
+3. **Higiene obligatoria en Google Colab:** Ejecuta siempre `Editar > Borrar todas las salidas` antes de guardar o versionar un `.ipynb` y desconecta el entorno de ejecución al concluir cada sesión.
+
+### Controles Técnicos Complementarios
 - **Protección contra fugas al analizar archivos:** Tanto [scripts/chat_defensivo.ps1](../../scripts/chat_defensivo.ps1) como [colab/01_asistente_defensivo_colab.ipynb](../../colab/01_asistente_defensivo_colab.ipynb) bloquean por defecto archivos sensibles (`.env`, `.pem`, `.key`, `id_rsa`, `secrets.*`, etc.), aplican un límite de 512 KB y (en Colab) eliminan el archivo temporal de `/content` al finalizar el análisis.
 - **Manejo seguro del token local:** Para hosts remotos dedicados, definir `$env:LLM_API_TOKEN` o usar la entrada oculta `-AsSecureString` en lugar de escribir credenciales en la línea de comandos.
 
